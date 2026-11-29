@@ -1,29 +1,34 @@
 # Design and Analysis of a Ratchet Leadscrew Mechanism
 
-**Mechanical Engineering · Dynamic Modeling · Simulink**
+*Mechanical design and system modelling using MATLAB & Simulink.*
 
-An academic mechanical-system modeling project focused on a ratchet and leadscrew mechanism.
+## About the project
 
-## Engineering highlights
+I worked on this project during my bachelor's in Mechatronics Engineering. The idea was to understand how a ratchet and leadscrew work together and to study the behaviour of the mechanism through mathematical modelling and simulation.
 
-- Mechanical design and analysis documented in the project report.
-- Simulink model supplied for studying the modeled system.
+A ratchet allows movement in one direction while restricting reverse motion, whereas a leadscrew converts rotary motion into linear movement. This project brings both concepts together in a single mechanical system.
+
+## What I worked on
+
+- Understanding the working principle of the mechanism.
+- Mechanical design and mathematical analysis.
+- Modelling the system in MATLAB/Simulink.
+- Documenting the calculations, design and simulation in the project report.
 
 ## Project files
 
-| File | Purpose |
+| File | Description |
 | --- | --- |
-| [Modelling.slx](Modelling.slx) | Simulink model |
-| [Project Report.pdf](Project%20Report.pdf) | Engineering report (PDF) |
+| [Project Report.pdf](Project%20Report.pdf) | Design, calculations and detailed project analysis |
+| [Modelling.slx](Modelling.slx) | Simulink model of the mechanism |
 
-## How to explore or reproduce
+To explore the model, open `Modelling.slx` in MATLAB/Simulink. The project report provides the background and details needed to understand the model.
 
-Open `Modelling.slx` using MATLAB and Simulink. Review the project report for model parameters, equations and assumptions before running the model.
+## What I learned
 
-## Scope and limitations
+This project helped me connect mechanical design with mathematical modelling and understand how the motion of a mechanical system can be represented in Simulink.
 
-Required MATLAB release, toolbox dependencies and verified simulation outputs should be documented after running the original model.
+---
 
-## Portfolio
-
-[Hassan Ali Janjua — Engineering portfolio](https://github.com/HassanAliJanjua03)
+**Hassan Ali Janjua**  
+Mechatronics Engineering | [GitHub Portfolio](https://github.com/HassanAliJanjua03)
